@@ -29,10 +29,6 @@
       </p>
     </td>
     <td width="38%" valign="top">
-      <h2 align="center">Focus</h2>
-      <p align="center">
-        <img src="assets/chips/focus.svg" alt="Focus areas" />
-      </p>
     </td>
   </tr>
 </table>
