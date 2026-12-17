@@ -7,7 +7,7 @@
 
   <p>
     <a href="https://liamwalker.me" target="_blank" rel="noreferrer">
-      <img src="assets/buttons/portfolio.svg" height="60" alt="Visit Portfolio" />
+      <img src="assets/buttons/portfolio.svg" height="60" alt="Visit Digital Portfolio" />
     </a>
     <a href="https://linkedin.com/in/liamrwalker/" target="_blank" rel="noreferrer">
       <img src="assets/buttons/linkedin.svg" height="60" alt="Connect on LinkedIn" />
@@ -15,12 +15,6 @@
   </p>
 </div>
 
-<table>
-  <tr>
-  
-
-  </tr>
-</table>
 
 <h2 align="left">Toolbox</h2>
 
