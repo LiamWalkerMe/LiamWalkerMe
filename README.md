@@ -17,19 +17,8 @@
 
 <table>
   <tr>
-    <td width="62%" valign="top">
-      <h2>About</h2>
-      <p>
-        My work lives where engineering rigor meets design taste. I like building systems that solve practical
-        problems, communicate clearly, and still leave room for personality.
-      </p>
-      <p>
-        That has taken shape through robotics, front-end development, hardware projects, creative tooling, and product
-        thinking that bridges the technical side with the human one.
-      </p>
-    </td>
-    <td width="38%" valign="top">
-    </td>
+  
+
   </tr>
 </table>
 
