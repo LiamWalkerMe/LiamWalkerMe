@@ -1,16 +1,8 @@
-<svg width="300" height="112" viewBox="0 0 300 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="designTitle designDesc">
+<svg width="300" height="40" viewBox="0 0 300 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="designTitle designDesc">
   <title id="designTitle">Design And Creative</title>
-  <desc id="designDesc">Rounded pill chips for Figma, Framer, Photoshop, Illustrator, Premiere Pro, and After Effects.</desc>
-  <rect x="60" y="4" width="74" height="32" rx="16" fill="#F24E1E" />
-  <rect x="142" y="4" width="98" height="32" rx="16" fill="#FF9A00" />
-  <rect x="34" y="40" width="112" height="32" rx="16" fill="#31A8FF" />
-  <rect x="154" y="40" width="112" height="32" rx="16" fill="#9999FF" />
-  <rect x="54" y="76" width="110" height="32" rx="16" fill="#6D28D9" />
-  <rect x="172" y="76" width="74" height="32" rx="16" fill="#000000" />
-  <text x="97" y="24.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Figma</text>
-  <text x="191" y="24.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Illustrator</text>
-  <text x="90" y="60.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Photoshop</text>
-  <text x="210" y="60.5" fill="#111827" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Premiere Pro</text>
-  <text x="109" y="96.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">After Effects</text>
-  <text x="209" y="96.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Framer</text>
+  <desc id="designDesc">Rounded pill chips for Figma and Adobe Creative Suite.</desc>
+  <rect x="28" y="4" width="70" height="32" rx="16" fill="#C63D14" />
+  <rect x="106" y="4" width="166" height="32" rx="16" fill="#B91C1C" />
+  <text x="63" y="24.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Figma</text>
+  <text x="189" y="24.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Adobe Creative Suite</text>
 </svg>

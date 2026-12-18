@@ -1,14 +1,22 @@
-<svg width="300" height="76" viewBox="0 0 300 76" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="webCloudTitle webCloudDesc">
+<svg width="300" height="148" viewBox="0 0 300 148" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="webCloudTitle webCloudDesc">
   <title id="webCloudTitle">Web And Cloud</title>
-  <desc id="webCloudDesc">Rounded pill chips for React, AWS, MySQL, MariaDB, and GitHub Pages.</desc>
-  <rect x="71" y="4" width="62" height="32" rx="16" fill="#FF9900" />
-  <rect x="141" y="4" width="88" height="32" rx="16" fill="#003545" />
-  <rect x="4" y="40" width="70" height="32" rx="16" fill="#0F172A" />
-  <rect x="82" y="40" width="78" height="32" rx="16" fill="#4479A1" />
-  <rect x="168" y="40" width="128" height="32" rx="16" fill="#181717" />
-  <text x="102" y="24.5" fill="#111827" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">AWS</text>
-  <text x="185" y="24.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">MariaDB</text>
-  <text x="39" y="60.5" fill="#61DAFB" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">React</text>
-  <text x="121" y="60.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">MySQL</text>
-  <text x="232" y="60.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">GitHub Pages</text>
+  <desc id="webCloudDesc">Rounded pill chips for React, Node.js, Vite, AWS, Microsoft Azure, Apache HTTP Server, Databricks, WordPress, and GitHub Pages.</desc>
+  <rect x="34" y="4" width="68" height="32" rx="16" fill="#0F172A" />
+  <rect x="110" y="4" width="84" height="32" rx="16" fill="#2F6B39" />
+  <rect x="202" y="4" width="64" height="32" rx="16" fill="#6D28D9" />
+  <rect x="46" y="40" width="60" height="32" rx="16" fill="#FF9900" />
+  <rect x="114" y="40" width="140" height="32" rx="16" fill="#0063B1" />
+  <rect x="17" y="76" width="160" height="32" rx="16" fill="#8E284C" />
+  <rect x="185" y="76" width="98" height="32" rx="16" fill="#B9342A" />
+  <rect x="44" y="112" width="92" height="32" rx="16" fill="#185A7D" />
+  <rect x="144" y="112" width="112" height="32" rx="16" fill="#181717" />
+  <text x="68" y="24.5" fill="#61DAFB" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">React</text>
+  <text x="152" y="24.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Node.js</text>
+  <text x="234" y="24.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Vite</text>
+  <text x="76" y="60.5" fill="#111827" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">AWS</text>
+  <text x="184" y="60.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Microsoft Azure</text>
+  <text x="97" y="96.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Apache HTTP Server</text>
+  <text x="234" y="96.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">Databricks</text>
+  <text x="90" y="132.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">WordPress</text>
+  <text x="200" y="132.5" fill="#FFFFFF" font-size="13.5" font-weight="700" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">GitHub Pages</text>
 </svg>
